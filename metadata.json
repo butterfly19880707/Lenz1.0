@@ -1,0 +1,5 @@
+{
+  "name": "Lenz: Language Explorer",
+  "description": "Scan physical objects to learn their names and context in English and Japanese using AI vision.",
+  "requestFramePermissions": ["camera"]
+}
